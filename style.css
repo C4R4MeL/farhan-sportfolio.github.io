@@ -1,0 +1,419 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+
+    height: 100vh;
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    background: linear-gradient(to bottom, #213448, #547792);
+    /* Gradient background */
+    color: #f4f4f4;
+    /* Text color for better contrast */
+    padding-top: 4rem; /* Add padding to prevent content overlap with the fixed navbar */
+}
+
+.navbar {
+    position: fixed; /* Fix the navbar position */
+    top: 0; /* Align it to the top of the page */
+    left: 0;
+    width: 100%; /* Ensure it spans the full width */
+    z-index: 1000; /* Ensure it stays above other elements */
+    padding-block: 1rem;
+
+    display: flex;
+    justify-content: space-around; /* Space between logo and nav items */
+    align-items: center;
+    background-color: #213448;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    /* Add shadow for depth */
+    transition: transform 0.3s ease-in-out;
+}
+
+.navbar.hidden {
+    transform: translateY(-100%);
+}
+
+.logo h1 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+.logo h1 a {
+    color: white; /* Set text color to white */
+    text-decoration: none; /* Remove underline */
+}
+
+.nav-list ul {
+    display: flex;
+    justify-content: flex-end; /* Align navbar to the right */
+    gap: 2rem 1rem;
+}
+
+.nav-list li {
+    list-style-type: none;
+    padding: 0.5rem ;
+
+}
+
+.nav-list li a {
+    padding: 0.5rem 1.5rem;
+    border-radius: 999px;
+    text-decoration: none;
+    font-size: 1.05rem;
+    font-weight: 1000;
+    color: white;
+    transition: all 0.2s ease-in-out;
+}
+
+.nav-list li:hover a {
+    background-color: #547792;
+    color: white;
+    transform: scale(1.1);
+    /* Add scaling effect */
+}
+
+main {
+    position: relative; 
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem; /* Reduce the gap between #hero and aside */
+    background-color: #213448;
+    height: auto;
+    padding: 2rem;
+    border-radius: 12px;
+}
+
+.articles {
+    display: flex;
+    flex-direction: column;
+    /* Elemen artikel tetap vertikal */
+    gap: 1.5rem;
+    /* Memberi jarak antar artikel */
+    flex: 3;
+    /* Artikel mengambil lebih banyak ruang dibandingkan aside */
+    width: 100%;
+}
+
+#hero {
+    background-color: transparent;
+    flex: 1;
+    max-width: 500px; /* Reduce width */
+    height: 300px; /* Reduce height */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Center content vertically */
+    align-items: flex-start; /* Align content to the left */
+    padding: 1.5rem; /* Reduce padding */
+    margin: 130px 0 180px 100px; /* Adjust margins */
+    text-align: left; /* Align text to the left */
+    color: white; /* Ensure text is visible */
+    position: relative; /* for positioning the profile image */
+}
+
+#hero h1 {
+    font-size: 2.5rem; /* Reduce font size */
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    color: #94B4C1;
+}
+
+#hero h2 {
+    font-size: 1.2rem; /* Adjust subtitle size */
+    margin-bottom: 1rem;
+}
+
+#hero p, #AboutMe p {
+    font-size: 0.9rem; /* Reduce paragraph font size */
+    margin-bottom: 0.5rem;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 0.8rem; /* Reduce gap between icons */
+    margin-top: 0.5rem;
+}
+
+.social-icons a {
+    width: 30px; /* Reduce icon size */
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid white;
+    border-radius: 50%;
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+    background-color: white;
+    color: #94B4C1;
+}
+
+
+/* aside removed from layout; profile now inside hero */
+
+/* profile styling when located inside hero */
+.profil {
+    margin-top: 2rem;
+}
+
+.profil img {
+    width: 380px;
+    height: 380px;
+    border-radius: 50%;
+    border: 3px solid #94B4C1;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.6);
+}
+
+.profil img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.8);
+}
+
+/* position profile image to the right of hero without altering text flow */
+.profil {
+    position: absolute;
+    top: 40%;
+    right: -280px; /* push a bit further right for gap */
+    transform: translate(50%, -50%); /* move beyond hero boundary to the right */
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #213448;
+    color: #f4f4f4;
+    font-size: 0.9rem;
+    border-top: 2px solid #547792;
+}
+
+#Contact{
+    width: 600px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: #94B4C1;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+#Contact h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: #94B4C1;
+    text-align: center;
+}
+
+#sertifikat{
+    width: 1100px;
+    margin: 2rem auto;
+    padding: 2rem;
+}
+/* certificate gallery grid */
+.cert-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.cert-gallery img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    transition: transform 0.2s ease;
+}
+
+.cert-gallery img:hover {
+    transform: scale(1.05);
+}
+
+#Contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+#Contact label {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #213448;
+}
+
+#Contact input,
+#Contact textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    background-color: #f4f4f4;
+    color: #213448;
+    transition: border-color 0.3s ease;
+}
+#Contact h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: #213448;
+    text-align: center;
+}
+#Contact input:focus,
+#Contact textarea:focus {
+    border-color: #547792;
+    outline: none;
+}
+
+#Contact button {
+    padding: 0.8rem;
+    font-size: 1rem;
+    font-weight: bold;
+    color: white;
+    background-color: #547792;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#Contact button:hover {
+    background-color: #213448;
+}
+
+/* CTA Buttons in Hero Section */
+.cta-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.btn-primary {
+    background-color: #547792;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #213448;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.btn-secondary:hover {
+    background-color: white;
+    color: #213448;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 255, 255, 0.2);
+}
+
+/* Table styling for About Me */
+.skills-table {
+    width: 550px;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    clear: both;
+}
+
+.skills-table th,
+.skills-table td {
+    border: 1px solid #547792;
+    padding: 0.75rem;
+    text-align: left;
+}
+
+.skills-table th {
+    background-color: #547792;
+    color: white;
+}
+
+.skills-table tr:nth-child(even) {
+    background-color: rgba(84, 119, 146, 0.2);
+}
+
+/* center and simplify about section */
+.content {
+    width: 100%;
+}
+
+#AboutMe {
+    width: 100%;
+    padding: 0.5rem 2rem;
+}
+
+#AboutMe .web {
+    float: right;
+    width: 180px;
+    margin-right: 10rem;
+}
+
+#AboutMe img[src="web.png"] {
+    width: 200px;
+    height: auto;
+}
+
+#AboutMe h1, #sertifikat h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #f4f4f4;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+#AboutMe h2 {
+    font-size: 1.8rem;
+    color: #94B4C1;
+    font-weight: bold;
+}
+
+#AboutMe h3 {
+    font-size: 1.3rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    color: #f4f4f4;
+}
+
+#AboutMe p {
+    line-height: 1.6;
+    margin: 1.5rem 0.5rem;
+    font-size: 1rem;
+    max-width: 550px;
+    text-align: justify;
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Page Dicoding</title>
+
+    <!-- My Own CSS -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+        integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                <h1><a href="#hero">MyPortfolio</a></h1> <!-- Add link to #hero -->
+            </div>
+            <nav class="nav-list">
+                <ul>
+                    <li><a href="#AboutMe">About Me</a></li>
+                    <li><a href="contact.html">Contact Me</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div class="articles">
+            <article id="hero">
+                <h2>Hello, It's Me</h2>
+                <h1>Muhammad Farhan Alafif</h1>
+                <p>(2408107010075)</p>
+                <p>I am a computer science student passionate about web development and technology.</p>
+                <div class="cta-buttons">
+                    <a href="#AboutMe" class="btn btn-primary">Learn More About Me</a>
+                    <a href="contact.html" class="btn btn-secondary">Get In Touch</a>
+                </div>
+                <!-- profile image relocated from aside -->
+                <div class="profil">
+                    <img src="fotoprofil.jpg" alt="Foto Profil" />
+                </div>
+            </article>
+            <div class="content">
+                <article id="AboutMe">
+                    <h1>About Me</h1>
+                    <h2>Hello, I'm</h2>
+                    <h2><strong>Muhammad Farhan Alafif</strong></h2>
+                    <div class="web">
+                        <img src="web.png" alt="Foto Website" />
+                    </div>
+                    <p>seorang mahasiswa informatika di universitas syiah kuala yang passion di bidang teknologi dan
+                        pengembangan web. Saat ini saya
+                        sedang mendalami <strong>HTML, CSS, dan JavaScript</strong> untuk membangun aplikasi web yang
+                        responsif dan user-friendly.</p>
+                    <table class="skills-table">
+                        <tr>
+                            <th>Skill</th>
+                            <th>Level</th>
+                        </tr>
+                        <tr>
+                            <td>HTML &amp; CSS</td>
+                            <td>Intermediate</td>
+                        </tr>
+                        <tr>
+                            <td>JavaScript</td>
+                            <td>Intermediate</td>
+                        </tr>
+                        <tr>
+                            <td>Git &amp; GitHub</td>
+                            <td>Intermediate</td>
+                        </tr>
+                    </table>
+                </article>
+
+
+                <article id="sertifikat">
+                    <h1>Sertifikat</h1>
+                    <!-- gallery mimics portfolio showcase -->
+                    <div class="cert-gallery">
+                        <img src="sert1.jpg" alt="Sertifikat 1">
+                        <img src="sert2.jpg" alt="Sertifikat 2">
+                        <img src="sert3.jpg" alt="Sertifikat 3">
+                        <img src="sert4.jpg" alt="Sertifikat 4">
+                        <img src="sert5.jpg" alt="Sertifikat 5">
+                    </div>
+                </article>
+            </div>
+
+        </div>
+
+        <!-- aside removed; profile moved into hero section to prevent layout interference -->
+    </main>
+    <footer>
+        <p>&copy; 2023 My Portfolio. All rights reserved.</p>
+        <p>Follow me on</p>
+        <div class="social-icons">
+            <a href="https://www.instagram.com/farhan.fifel/"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/muhammad-farhan-alafif-7285a92a6/"><i class="fab fa-linkedin"></i></a>
+        </div>
+    </footer>
+</body>
+
+</html>
